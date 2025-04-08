@@ -21,8 +21,8 @@ Finalmente otro poco de texto aquí
 
 ### Ejemplo de video
 <div align="left">
-   <a href="https://www.youtube.com/watch?v=jWQx2f-CErU">
-        <img src="https://img.youtube.com/vi/jWQx2f-CErU">
+   <a href="https://www.youtube.com/watch?v=Si5pQHRRH5w">
+        <img src="https://img.youtube.com/vi/Si5pQHRRH5w/o.jpg" style="width:100%;">
    </a> 
 </div>
 
