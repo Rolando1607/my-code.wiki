@@ -1,7 +1,9 @@
 # Inicio Rápido: Cómo hacer una simulación en OPD
 
 ## Contenido
+-[¿Qué es una simulación?](#¿qué-es-una-simulación?)
 
+-[¿Cómo hacer una simulación?](#¿cómo-hacer-una-simulación?)
 
 ## ¿Qué es una simulación?
 Una simulación, tambíen llamada corrida, es una calendarización de las sesiones de un programa educativo que tiene por objetivo establecer algunas fechas e información clave para las actividades de venta como por ejemplo: fecha de finalización, meses calendario de duración, y si corresponde las fechas tentativas de las experiencias nacionales o internacionales que incluye el programa. Estos aspectos clave son recogidos en un documento, normalmente en pdf, denominado "calendario" que es la salida formal del proceso de simulación.
