@@ -36,8 +36,9 @@ Para hacer una simulación (corrida) realiza los siguintes pasos:
 4) En breves minutos tendrás tu simulación lista. Cambia a la vista "Calendario" para visualizar el resultado final
 ![image](https://github.com/user-attachments/assets/2c6417f3-2008-46aa-916f-90ea7dfe18a0)
 
-5) En la vista calendario presiona previsualizar para ver el producto final de tu simulación, desde allí podrás exportarlo en PDF y compartirlo. ¡Ya tienes tu primera simulación hecha!
+5) En la vista calendario presiona previsualizar para ver el producto final de tu simulación. ¡Ya tienes tu primera simulación hecha!
 ![image](https://github.com/user-attachments/assets/f540c22c-f0e6-4f54-bbf4-603528cfd05f)
+Desde la previsualización podrás exportar el calendario a PDF y compartirlo
 ![image](https://github.com/user-attachments/assets/6ef697d8-c201-4fec-835b-5620a68f9709)
 
 
